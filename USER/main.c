@@ -4,6 +4,12 @@ u16 MAX_Motor_Speed=0;
 int Motor_Speed_Left=0; //左
 int Motor_Speed_Right=0; //右
 u8 Command=0;  //机械臂和机械爪指令
+
+extern int TIM3_sumcode;
+extern int TIM4_sumcode;
+extern int Encoder_Timer3_sum;
+extern int Encoder_Timer4_sum;
+
 float alpha = 0.2;  //一阶低通滤波参数，用于“慢启动”
 
 int main(void)																																																																																																																																																																																																
@@ -19,6 +25,7 @@ int main(void)
 	NRF24L01_Init();
 	USART1_Init(9600);
 	uart3_init(115200);
+	DMA1_Stream3_Config();
 	TIM3_Encoder_Init(65535,1-1);//编码器1函数初始化
 	TIM4_Encoder_Init(65535,1-1);//编码器2函数初始化
 	POWER_Init();
@@ -70,7 +77,31 @@ int main(void)
 //	Stepper_Arm_Move(350000,0,5); //0为下去  脉冲350000
 //	Stepper_Claw_Move(55000,0,5);//0为闭合，1为张开
 //	Stepper_Arm_Move(350000,1,5); //0为下去  脉冲350000
+//	while(1){
+//		u8 kk=KEY_Scan(0);
+//		if (kk == 5){
+//			// 编码器测试
+//			TIM3->CNT=0;
+//			TIM3_sumcode=0;
+//			Encoder_Timer3_sum=0;
+//			TIM4->CNT=0;
+//			TIM4_sumcode=0;
+//			Encoder_Timer4_sum=0;
+//			Motor_Move(700, 700);
+//			while(Encoder_Timer3_sum < 5500 || Encoder_Timer4_sum < 5500){
+//				delay_ms(10);
+//				OLED_Refresh();
+//			}
+//			Motor_Move(0, 0);
+//			OLED_ShowNum(0,30,123,4,8,1);
+//		}
 
+//		delay_ms(10);
+//		OLED_Refresh();
+//	}
+	
+	
+	
 	while(1){
 		//遥控手柄控制
 		if(NRF24L01_RxPacket(tmp_buf)==0){

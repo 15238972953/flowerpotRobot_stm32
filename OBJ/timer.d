@@ -44,3 +44,5 @@
 ..\obj\timer.o: ..\HARDWARE\NRF24L01\24l01.h
 ..\obj\timer.o: ..\HARDWARE\NRF24L01\spi.h
 ..\obj\timer.o: ..\HARDWARE\STEPPER\stepper.h
+..\obj\timer.o: ..\HARDWARE\encode\encode.h
+..\obj\timer.o: ..\HARDWARE\USART3\UART3.h

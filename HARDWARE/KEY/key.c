@@ -22,7 +22,13 @@ void KEY_Init(void){
 //2，KEY1按下
 //3，KEY2按下 
 //4，WKUP按下 WK_UP
-//注意此函数有响应优先级,KEY0>KEY1>KEY2>WK_UP!!
+//注意此函数有响应优先级,KEY1>KEY2>KEY3>KEY4>KEY5
+
+// 按键布局说明
+//      1
+//  2   5   3
+//      4
+
 u8 KEY_Scan(u8 mode)
 {	 
 	static u8 key_up=1;//按键按松开标志

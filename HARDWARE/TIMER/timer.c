@@ -1,5 +1,6 @@
 #include "timer.h"
 #include "encode.h"
+#include "UART3.h"
 
 extern int Motor_Speed_Left;
 extern int Motor_Speed_Right;
@@ -70,6 +71,11 @@ void TIM7_IRQHandler(void)                          //得到编码器素的和位置
 		sum_Read_Encoder_cnt();
 		Encoder_Timer3_sum=abs(encode.TIM3_sum_encode);
 		Encoder_Timer4_sum=abs(encode.TIM4_sum_encode);
+		Prepare_Frame(Encoder_Timer3_sum, Encoder_Timer3_sum);
+		USART3_Send_DMA();
+		
+//		OLED_ShowNum(0,10,Encoder_Timer3_sum,4,8,1);
+//		OLED_ShowNum(0,20,Encoder_Timer4_sum,4,8,1);
 		//OLED_ShowNum(0,20,tmp_buf[1],3,8,1);
 //		OLED_ShowNum(0,30,tmp_buf[2],3,8,1);
 //		OLED_ShowNum(0,40,tmp_buf[3],3,8,1);

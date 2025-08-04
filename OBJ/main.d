@@ -51,3 +51,4 @@
 ..\obj\main.o: ..\HARDWARE\POWER\power.h
 ..\obj\main.o: ..\HARDWARE\TIMER\timer.h
 ..\obj\main.o: ..\HARDWARE\USART3\UART3.h
+..\obj\main.o: ..\HARDWARE\encode\encode.h

@@ -50,12 +50,12 @@ void USART1_Init(unsigned long baudrate)
 void USART1_IRQHandler(void)
 {
 	if(USART_GetITStatus(USART1, USART_IT_TXE) != RESET){   
-    USART_SendData(USART1, tmp_buf[1]); 
-    USART_ClearITPendingBit(USART1, USART_IT_TXE); 
-  }else if(USART_GetITStatus(USART1, USART_IT_RXNE) != RESET){
+		USART_SendData(USART1, tmp_buf[1]); 
+		USART_ClearITPendingBit(USART1, USART_IT_TXE); 
+	}else if(USART_GetITStatus(USART1, USART_IT_RXNE) != RESET){
 		res = USART_ReceiveData(USART1);
 		USART_ClearITPendingBit(USART1, USART_IT_RXNE);
-  }
-		USART_ClearITPendingBit(USART1,USART_IT_ORE);
+	}
+	USART_ClearITPendingBit(USART1,USART_IT_ORE);
 }
 
