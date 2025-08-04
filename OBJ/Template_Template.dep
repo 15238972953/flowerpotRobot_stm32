@@ -1,5 +1,5 @@
 Dependencies for Project 'Template', Target 'Template': (DO NOT MODIFY !)
-F (.\main.c)(0x6890A449)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork -I ..\CORE -I ..\SYSTEM\delay -I ..\SYSTEM\sys -I ..\USER -I ..\FWLIB\inc -I ..\USER -I ..\HARDWARE\BEEP -I ..\HARDWARE\KEY -I ..\HARDWARE\OLED -I ..\HARDWARE\LED -I ..\HARDWARE\EC11 -I ..\HARDWARE\POWER -I ..\HARDWARE\STEPPER -I ..\HARDWARE\MOTOR -I ..\HARDWARE\NRF24L01 -I ..\HARDWARE\USART1 -I ..\HARDWARE\TIMER -I ..\HARDWARE\MULTIMENU -I ..\HARDWARE\EXTI -I ..\HARDWARE\USART3 -I ..\HARDWARE\encode-I.\RTE\_Template-I"D:\keil\new install\Keil\STM32F4xx_DFP\2.17.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-I"D:\keil\new install\ARM\CMSIS\Include"-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx -DUSE_STDPERIPH_DRIVER-o ..\obj\main.o --omf_browse ..\obj\main.crf --depend ..\obj\main.d)
+F (.\main.c)(0x6890B53B)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork -I ..\CORE -I ..\SYSTEM\delay -I ..\SYSTEM\sys -I ..\USER -I ..\FWLIB\inc -I ..\USER -I ..\HARDWARE\BEEP -I ..\HARDWARE\KEY -I ..\HARDWARE\OLED -I ..\HARDWARE\LED -I ..\HARDWARE\EC11 -I ..\HARDWARE\POWER -I ..\HARDWARE\STEPPER -I ..\HARDWARE\MOTOR -I ..\HARDWARE\NRF24L01 -I ..\HARDWARE\USART1 -I ..\HARDWARE\TIMER -I ..\HARDWARE\MULTIMENU -I ..\HARDWARE\EXTI -I ..\HARDWARE\USART3 -I ..\HARDWARE\encode-I.\RTE\_Template-I"D:\keil\new install\Keil\STM32F4xx_DFP\2.17.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-I"D:\keil\new install\ARM\CMSIS\Include"-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx -DUSE_STDPERIPH_DRIVER-o ..\obj\main.o --omf_browse ..\obj\main.crf --depend ..\obj\main.d)
 I (main.h)(0x68906A70)
 I (..\HARDWARE\LED\led.h)(0x650D6B96)
 I (..\SYSTEM\sys\sys.h)(0x650D6B96)
@@ -50,7 +50,7 @@ I (..\HARDWARE\NRF24L01\spi.h)(0x6671AC9F)
 I (..\HARDWARE\USART1\usart1.h)(0x6806F962)
 I (..\HARDWARE\POWER\power.h)(0x6676DBB9)
 I (..\HARDWARE\TIMER\timer.h)(0x66A4EA0E)
-I (..\HARDWARE\USART3\UART3.h)(0x6890A311)
+I (..\HARDWARE\USART3\UART3.h)(0x6890BA29)
 I (..\HARDWARE\encode\encode.h)(0x68906976)
 F (.\stm32f4xx_it.c)(0x650D6B96)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork -I ..\CORE -I ..\SYSTEM\delay -I ..\SYSTEM\sys -I ..\USER -I ..\FWLIB\inc -I ..\USER -I ..\HARDWARE\BEEP -I ..\HARDWARE\KEY -I ..\HARDWARE\OLED -I ..\HARDWARE\LED -I ..\HARDWARE\EC11 -I ..\HARDWARE\POWER -I ..\HARDWARE\STEPPER -I ..\HARDWARE\MOTOR -I ..\HARDWARE\NRF24L01 -I ..\HARDWARE\USART1 -I ..\HARDWARE\TIMER -I ..\HARDWARE\MULTIMENU -I ..\HARDWARE\EXTI -I ..\HARDWARE\USART3 -I ..\HARDWARE\encode-I.\RTE\_Template-I"D:\keil\new install\Keil\STM32F4xx_DFP\2.17.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-I"D:\keil\new install\ARM\CMSIS\Include"-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx -DUSE_STDPERIPH_DRIVER-o ..\obj\stm32f4xx_it.o --omf_browse ..\obj\stm32f4xx_it.crf --depend ..\obj\stm32f4xx_it.d)
 I (stm32f4xx_it.h)(0x650D6B96)
@@ -1856,7 +1856,7 @@ I (..\FWLIB\inc\stm32f4xx_can.h)(0x650D6B96)
 I (..\FWLIB\inc\stm32f4xx_dac.h)(0x650D6B96)
 I (..\FWLIB\inc\stm32f4xx_dcmi.h)(0x650D6B96)
 I (..\FWLIB\inc\stm32f4xx_fsmc.h)(0x650D6B96)
-F (..\HARDWARE\TIMER\timer.c)(0x6890A3A8)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork -I ..\CORE -I ..\SYSTEM\delay -I ..\SYSTEM\sys -I ..\USER -I ..\FWLIB\inc -I ..\USER -I ..\HARDWARE\BEEP -I ..\HARDWARE\KEY -I ..\HARDWARE\OLED -I ..\HARDWARE\LED -I ..\HARDWARE\EC11 -I ..\HARDWARE\POWER -I ..\HARDWARE\STEPPER -I ..\HARDWARE\MOTOR -I ..\HARDWARE\NRF24L01 -I ..\HARDWARE\USART1 -I ..\HARDWARE\TIMER -I ..\HARDWARE\MULTIMENU -I ..\HARDWARE\EXTI -I ..\HARDWARE\USART3 -I ..\HARDWARE\encode-I.\RTE\_Template-I"D:\keil\new install\Keil\STM32F4xx_DFP\2.17.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-I"D:\keil\new install\ARM\CMSIS\Include"-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx -DUSE_STDPERIPH_DRIVER-o ..\obj\timer.o --omf_browse ..\obj\timer.crf --depend ..\obj\timer.d)
+F (..\HARDWARE\TIMER\timer.c)(0x6890B519)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork -I ..\CORE -I ..\SYSTEM\delay -I ..\SYSTEM\sys -I ..\USER -I ..\FWLIB\inc -I ..\USER -I ..\HARDWARE\BEEP -I ..\HARDWARE\KEY -I ..\HARDWARE\OLED -I ..\HARDWARE\LED -I ..\HARDWARE\EC11 -I ..\HARDWARE\POWER -I ..\HARDWARE\STEPPER -I ..\HARDWARE\MOTOR -I ..\HARDWARE\NRF24L01 -I ..\HARDWARE\USART1 -I ..\HARDWARE\TIMER -I ..\HARDWARE\MULTIMENU -I ..\HARDWARE\EXTI -I ..\HARDWARE\USART3 -I ..\HARDWARE\encode-I.\RTE\_Template-I"D:\keil\new install\Keil\STM32F4xx_DFP\2.17.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-I"D:\keil\new install\ARM\CMSIS\Include"-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx -DUSE_STDPERIPH_DRIVER-o ..\obj\timer.o --omf_browse ..\obj\timer.crf --depend ..\obj\timer.d)
 I (..\HARDWARE\TIMER\timer.h)(0x66A4EA0E)
 I (..\SYSTEM\sys\sys.h)(0x650D6B96)
 I (..\USER\stm32f4xx.h)(0x650D6B96)
@@ -1902,7 +1902,7 @@ I (..\HARDWARE\NRF24L01\24l01.h)(0x668213EF)
 I (..\HARDWARE\NRF24L01\spi.h)(0x6671AC9F)
 I (..\HARDWARE\STEPPER\stepper.h)(0x66A64AF8)
 I (..\HARDWARE\encode\encode.h)(0x68906976)
-I (..\HARDWARE\USART3\UART3.h)(0x6890A311)
+I (..\HARDWARE\USART3\UART3.h)(0x6890BA29)
 F (..\HARDWARE\MULTIMENU\multimenu.c)(0x667E725A)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork -I ..\CORE -I ..\SYSTEM\delay -I ..\SYSTEM\sys -I ..\USER -I ..\FWLIB\inc -I ..\USER -I ..\HARDWARE\BEEP -I ..\HARDWARE\KEY -I ..\HARDWARE\OLED -I ..\HARDWARE\LED -I ..\HARDWARE\EC11 -I ..\HARDWARE\POWER -I ..\HARDWARE\STEPPER -I ..\HARDWARE\MOTOR -I ..\HARDWARE\NRF24L01 -I ..\HARDWARE\USART1 -I ..\HARDWARE\TIMER -I ..\HARDWARE\MULTIMENU -I ..\HARDWARE\EXTI -I ..\HARDWARE\USART3 -I ..\HARDWARE\encode-I.\RTE\_Template-I"D:\keil\new install\Keil\STM32F4xx_DFP\2.17.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-I"D:\keil\new install\ARM\CMSIS\Include"-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx -DUSE_STDPERIPH_DRIVER-o ..\obj\multimenu.o --omf_browse ..\obj\multimenu.crf --depend ..\obj\multimenu.d)
 I (..\HARDWARE\MULTIMENU\multimenu.h)(0x667E7260)
 I (..\SYSTEM\sys\sys.h)(0x650D6B96)
@@ -1979,8 +1979,8 @@ I (..\FWLIB\inc\stm32f4xx_dcmi.h)(0x650D6B96)
 I (..\FWLIB\inc\stm32f4xx_fsmc.h)(0x650D6B96)
 I (..\SYSTEM\delay\delay.h)(0x650D6B96)
 I (..\HARDWARE\KEY\key.h)(0x668251B0)
-F (..\HARDWARE\USART3\UART3.c)(0x6890A32B)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork -I ..\CORE -I ..\SYSTEM\delay -I ..\SYSTEM\sys -I ..\USER -I ..\FWLIB\inc -I ..\USER -I ..\HARDWARE\BEEP -I ..\HARDWARE\KEY -I ..\HARDWARE\OLED -I ..\HARDWARE\LED -I ..\HARDWARE\EC11 -I ..\HARDWARE\POWER -I ..\HARDWARE\STEPPER -I ..\HARDWARE\MOTOR -I ..\HARDWARE\NRF24L01 -I ..\HARDWARE\USART1 -I ..\HARDWARE\TIMER -I ..\HARDWARE\MULTIMENU -I ..\HARDWARE\EXTI -I ..\HARDWARE\USART3 -I ..\HARDWARE\encode-I.\RTE\_Template-I"D:\keil\new install\Keil\STM32F4xx_DFP\2.17.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-I"D:\keil\new install\ARM\CMSIS\Include"-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx -DUSE_STDPERIPH_DRIVER-o ..\obj\uart3.o --omf_browse ..\obj\uart3.crf --depend ..\obj\uart3.d)
-I (..\HARDWARE\USART3\UART3.h)(0x6890A311)
+F (..\HARDWARE\USART3\UART3.c)(0x6890B80C)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork -I ..\CORE -I ..\SYSTEM\delay -I ..\SYSTEM\sys -I ..\USER -I ..\FWLIB\inc -I ..\USER -I ..\HARDWARE\BEEP -I ..\HARDWARE\KEY -I ..\HARDWARE\OLED -I ..\HARDWARE\LED -I ..\HARDWARE\EC11 -I ..\HARDWARE\POWER -I ..\HARDWARE\STEPPER -I ..\HARDWARE\MOTOR -I ..\HARDWARE\NRF24L01 -I ..\HARDWARE\USART1 -I ..\HARDWARE\TIMER -I ..\HARDWARE\MULTIMENU -I ..\HARDWARE\EXTI -I ..\HARDWARE\USART3 -I ..\HARDWARE\encode-I.\RTE\_Template-I"D:\keil\new install\Keil\STM32F4xx_DFP\2.17.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-I"D:\keil\new install\ARM\CMSIS\Include"-D__UVISION_VERSION="525" -DSTM32F407xx -DSTM32F40_41xxx -DUSE_STDPERIPH_DRIVER-o ..\obj\uart3.o --omf_browse ..\obj\uart3.crf --depend ..\obj\uart3.d)
+I (..\HARDWARE\USART3\UART3.h)(0x6890BA29)
 I (..\SYSTEM\sys\sys.h)(0x650D6B96)
 I (..\USER\stm32f4xx.h)(0x650D6B96)
 I (..\CORE\core_cm4.h)(0x650D6B96)

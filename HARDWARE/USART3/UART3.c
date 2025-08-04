@@ -53,7 +53,7 @@ void uart3_init(unsigned long baudrate)
 	NVIC_InitStructure.NVIC_IRQChannelCmd = ENABLE;			//IRQ通道使能
 	NVIC_Init(&NVIC_InitStructure);	//根据指定的参数初始化VIC寄存器、
 }
-
+#if SEND_DMA
 void DMA1_Stream3_Config(void)
 {
 	DMA_InitTypeDef DMA_InitStructure;
@@ -83,6 +83,7 @@ void DMA1_Stream3_Config(void)
 	// 使能USART3 DMA TX请求
 	USART_DMACmd(USART3, USART_DMAReq_Tx, ENABLE);
 }
+#endif
 
 void Prepare_Frame(uint32_t value1, uint32_t value2)
 {
@@ -102,7 +103,7 @@ void Prepare_Frame(uint32_t value1, uint32_t value2)
 	}
 	tx_frame.checksum = sum;
 }
-
+#if SEND_DMA
 void USART3_Send_DMA(void)
 {
 	// 等待DMA空闲
@@ -113,6 +114,22 @@ void USART3_Send_DMA(void)
 
 	// 使能DMA流
 	DMA_Cmd(DMA1_Stream3, ENABLE);
+}
+#endif
+
+void USART3_Send_Data(uint8_t *data, uint8_t length)
+{
+	for(uint8_t i = 0; i < length; i++)
+	{
+		// 等待发送寄存器空
+		while(USART_GetFlagStatus(USART3, USART_FLAG_TXE) == RESET);
+
+		// 发送数据
+		USART_SendData(USART3, data[i]);
+	}
+
+	// 等待发送完成
+	while(USART_GetFlagStatus(USART3, USART_FLAG_TC) == RESET);
 }
 
 

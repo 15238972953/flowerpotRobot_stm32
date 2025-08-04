@@ -72,7 +72,10 @@ void TIM7_IRQHandler(void)                          //得到编码器素的和位置
 		Encoder_Timer3_sum=abs(encode.TIM3_sum_encode);
 		Encoder_Timer4_sum=abs(encode.TIM4_sum_encode);
 		Prepare_Frame(Encoder_Timer3_sum, Encoder_Timer3_sum);
+		#if SEND_DMA 
 		USART3_Send_DMA();
+		#endif
+		USART3_Send_Data((uint8_t*)&tx_frame, sizeof(tx_frame));
 		
 //		OLED_ShowNum(0,10,Encoder_Timer3_sum,4,8,1);
 //		OLED_ShowNum(0,20,Encoder_Timer4_sum,4,8,1);

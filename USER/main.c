@@ -25,7 +25,9 @@ int main(void)
 	NRF24L01_Init();
 	USART1_Init(9600);
 	uart3_init(115200);
+	#if SEND_DMA
 	DMA1_Stream3_Config();
+	#endif
 	TIM3_Encoder_Init(65535,1-1);//编码器1函数初始化
 	TIM4_Encoder_Init(65535,1-1);//编码器2函数初始化
 	POWER_Init();
