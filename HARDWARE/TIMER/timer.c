@@ -6,6 +6,7 @@ extern int Motor_Speed_Left;
 extern int Motor_Speed_Right;
 extern int Command;
 extern Encode encode;
+extern EncoderStruct Encoders;
 
 int Encoder_Timer3_sum=0;//定时器3编码器总数
 int Encoder_Timer4_sum=0;//定时器4编码器总数
@@ -68,15 +69,14 @@ void TIM7_init(u16 arr,u16 psc)
 void TIM7_IRQHandler(void)                          //得到编码器素的和位置
 {
 	if(TIM_GetITStatus(TIM7,TIM_IT_Update)==SET){
-		sum_Read_Encoder_cnt();
-		Encoder_Timer3_sum=abs(encode.TIM3_sum_encode);
-		Encoder_Timer4_sum=abs(encode.TIM4_sum_encode);
-		Prepare_Frame(Encoder_Timer3_sum, Encoder_Timer3_sum);
+		Solve_EncoData(0.01);    
+		Prepare_Frame(Encoders.speedA, Encoders.speedB);
 		#if SEND_DMA 
 		USART3_Send_DMA();
 		#endif
 		USART3_Send_Data((uint8_t*)&tx_frame, sizeof(tx_frame));
-		
+		OLED_Show3FNum(0,10,Encoders.disA,1,3,16,1);
+		OLED_Show3FNum(0,30,Encoders.speedA,1,3,16,1);
 //		OLED_ShowNum(0,10,Encoder_Timer3_sum,4,8,1);
 //		OLED_ShowNum(0,20,Encoder_Timer4_sum,4,8,1);
 		//OLED_ShowNum(0,20,tmp_buf[1],3,8,1);

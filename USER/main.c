@@ -31,8 +31,8 @@ int main(void)
 	TIM3_Encoder_Init(65535,1-1);//编码器1函数初始化
 	TIM4_Encoder_Init(65535,1-1);//编码器2函数初始化
 	POWER_Init();
-	TIM6_init(100-1,8400-1); //0.001s定时中断
-	TIM7_init(100-1,8400-1); //0.001s定时中断
+	TIM6_init(100-1,8400-1); //0.01s定时中断
+	TIM7_init(100-1,8400-1); //0.01s定时中断
 	
 //	Stepper_Claw_Move(55000,1,5);//0为闭合，1为张开
 //	Stepper_Arm_Move(350000,0,5); //0为下去  脉冲350000
@@ -102,7 +102,10 @@ int main(void)
 //		OLED_Refresh();
 //	}
 	
-	
+	while(1){
+		delay_ms(10);
+		OLED_Refresh();
+	}
 	
 	while(1){
 		//遥控手柄控制

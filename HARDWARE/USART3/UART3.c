@@ -85,7 +85,7 @@ void DMA1_Stream3_Config(void)
 }
 #endif
 
-void Prepare_Frame(uint32_t value1, uint32_t value2)
+void Prepare_Frame(float value1, float value2)
 {
 	uint8_t *p = (uint8_t*)&tx_frame;
 	uint8_t sum = 0;

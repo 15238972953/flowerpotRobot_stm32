@@ -10,8 +10,8 @@
 #pragma pack(push,1)   //保存当前对齐方式，并设置为1字节对齐
 typedef struct {
 	uint8_t header;
-	uint32_t data1;
-	uint32_t data2;
+	float data1;    // 左轮速度
+	float data2;    // 游轮速度
 	uint8_t checksum;
 }USART3_Frame;
 #pragma pack(pop)      // 恢复之前的对齐方式
@@ -23,7 +23,7 @@ void uart3_init(unsigned long baudrate);
 void DMA1_Stream3_Config(void);
 void USART3_Send_DMA(void);
 #endif
-void Prepare_Frame(uint32_t value1, uint32_t value2);
+void Prepare_Frame(float value1, float value2);
 void USART3_Send_Data(uint8_t *data, uint8_t length);
 extern volatile u8 USART3_RX_BUF[USART3_REC_LEN];
 extern volatile u8 USART3_RX_completed;

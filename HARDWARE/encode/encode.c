@@ -117,15 +117,15 @@ void Read_Encoder_cnt(void)
 *Description : 编码器解算距离、速度函数
 *Arguments   : none
 *Returns     : none
-*Notes       :17*4*36=2448：电机正转一圈，CNT计数值  3.14：Pi   6.4：轮子直径/cm  time：解算频率/s
+*Notes       :17*4*36=2448：电机正转一圈，CNT计数值  3.14：Pi   0.18：轮子直径/m  time：解算频率/s
 ********************************************************************************************************************
 */
 void Solve_EncoData(float time)
 {
 	Read_Encoder_cnt();
-	Encoders.disA=(Encoders.cntA/2448.0f)*3.14f*6.4f;						//单位厘米 cm
-	Encoders.disB=(Encoders.cntB/2448.0f)*3.14f*6.4f;
-	Encoders.speedA=-Encoders.disA/time;												//单位厘米 cm/s
+	Encoders.disA=(Encoders.cntA/2448.0f)*3.14f*0.18f;						//单位米 m
+	Encoders.disB=(Encoders.cntB/2448.0f)*3.14f*0.18f;
+	Encoders.speedA=-Encoders.disA/time;												//单位米 m/s
 	Encoders.speedB=-Encoders.disB/time; 
 }
 
